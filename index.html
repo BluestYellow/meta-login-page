@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Meu login</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <style>
+        .login-card-wrapper{height: 100vh;}
+    </style>
+</head>
+
+<body class="bg-ligh">
+    <div class="container">
+        <div class="row login-card-wrapper d-flex justify-content-center align-items-center">
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card p-4 shadow-lg">
+                    <div class="text-center mb-4">
+                        <h3>Acesso ao Sistema</h3>
+                        <p>Faça login para continuar</p>
+                    </div>
+
+                    <!--sem ações pq é so visual-->
+                    <form>
+                        <div class="mb-3">
+                            <label for="inputEmail" class="form-label">Endereço de Email</label>
+                            <input type="email" class="form-control" id="inputEmail">
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="inputPassword" class="form-label">password</label>
+                            <input type="password" class="form-control" id="inputPassword">
+                        </div>
+
+                        <div class="mb-4 form-check">
+                            <input type="checkbox" class="form-check-input" id="checkLembrar">
+                            <label class="form-check-label" for="checkLembrar">Lembrar de mim</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary mb-3 w-100">
+                            Entrar
+                        </button>
+
+                        <div class="text-center">
+                            <a href="#" class="text-decoration-none text-primary">Esqueceu a senha?</a>
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+
+</html>
